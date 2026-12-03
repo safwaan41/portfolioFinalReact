@@ -219,7 +219,9 @@ export default function App() {
                                 <h3 className="card__name">{w.name}</h3>
                                 <p className="card__kind">{w.kind}</p>
                                 <div className="card__links">
-                                    <a href={w.live} target="_blank" rel="noreferrer">View</a>
+                                    {w.live && (
+                                        <a href={w.live} target="_blank" rel="noreferrer">{w.liveLabel || 'View'}</a>
+                                    )}
                                     <a href={w.code} target="_blank" rel="noreferrer">Code</a>
                                 </div>
                             </div>
